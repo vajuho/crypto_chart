@@ -4,6 +4,7 @@ import matplotlib.pyplot as plt
 import matplotlib.dates as mdates
 from datetime import datetime
 
+# This program was made just to practice my skills in python. Claude was used during making this program
 # Fetch data from CoinGecko
 def fetch_coin(coin, days=30):
     print(f"  Fetching {coin} data...")
@@ -82,3 +83,4 @@ fig.text(0.01, 0.01, "● high   ● low   |   data: CoinGecko",
 
 plt.tight_layout()
 plt.show()
+# EOF
